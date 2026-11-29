@@ -4,6 +4,17 @@
  "events": [
   {
    "date": "2026-11-29",
+   "region": "Россия",
+   "operators": [
+    "mts"
+   ],
+   "type": "vpn_block",
+   "title": "МТС: VPN подключается, но ничего не грузится, зарубежные соединения рвутся после 16 КБ",
+   "source": "iXBT",
+   "url": "https://www.ixbt.com/news/2026/11/29/vpn-podkliucaetsia-soedinenie-s-serverami-ustanavlivaetsia-no-nicego-ne-zagruzaetsia-v-seti-mts-obnaruzili-strannyi-mexanizm-ograniceniia-zarubeznogo-trafika.html"
+  },
+  {
+   "date": "2026-11-29",
    "region": "Москва и Подмосковье",
    "operators": [
     "all"
