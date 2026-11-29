@@ -1,0 +1,615 @@
+{
+ "source": "https://thuggervpn.github.io/index-blokirovok/",
+ "updated": "2026-11-29",
+ "events": [
+  {
+   "date": "2026-11-29",
+   "region": "Москва и Подмосковье",
+   "operators": [
+    "all"
+   ],
+   "type": "vpn_block",
+   "title": "Не работает AdGuard VPN: жалобы на подключение в Москве не первый день",
+   "source": "Detector404",
+   "url": "https://detector404.ru/adguardvpn"
+  },
+  {
+   "date": "2026-11-28",
+   "region": "Пензенская область",
+   "operators": [
+    "all"
+   ],
+   "type": "outage",
+   "title": "В Пензе снова ограничили мобильный интернет вечером 28 ноября",
+   "source": "Пенза-Взгляд",
+   "url": "https://penzavzglyad.ru/news/212893/penzencev-28-noyabrya-predupredili-o-vvedenii-rezhima-bespilotnaya-opasnost"
+  },
+  {
+   "date": "2026-11-28",
+   "region": "Ульяновская область",
+   "operators": [
+    "all"
+   ],
+   "type": "outage",
+   "title": "Не работал мобильный интернет в Ульяновске ночью 28 ноября: почти 6 часов",
+   "source": "73online",
+   "url": "https://73online.ru/r/v_ulyanovskoy_oblasti_pochti_na_shest_chasov_vvodili_bespilotnuyu_opasnost-175104"
+  },
+  {
+   "date": "2026-11-28",
+   "region": "Татарстан",
+   "operators": [
+    "all"
+   ],
+   "type": "outage",
+   "title": "Сбои мобильного интернета в Татарстане утром 28 ноября: не работало такси",
+   "source": "Info24",
+   "url": "https://info24.ru/news/pochemu-ne-rabotaet-mobilnyj-internet-segodnya-28-noyabrya-gde-sboi-chto-delat.html"
+  },
+  {
+   "date": "2026-11-28",
+   "region": "Санкт-Петербург",
+   "operators": [
+    "mts"
+   ],
+   "type": "outage",
+   "title": "МТС в Петербурге: сеть пропадает вторую ночь подряд, телефон ловит только «Е»",
+   "source": "Info24",
+   "url": "https://info24.ru/news/chto-s-mts-segodnya-28-noyabrya-ne-rabotaet-internet-net-svyazi-chto-delat.html"
+  },
+  {
+   "date": "2026-11-28",
+   "region": "Архангельская область",
+   "operators": [
+    "all"
+   ],
+   "type": "outage",
+   "title": "В Архангельске и Северодвинске снова заработал мобильный интернет",
+   "source": "29.ру",
+   "url": "https://29.ru/text/gorod/2026/11/28/76797202/"
+  },
+  {
+   "date": "2026-11-28",
+   "region": "Москва и Подмосковье, Нижегородская область, Санкт-Петербург, Челябинская область, Самарская область, Свердловская область, Ростовская область, Хабаровский край, Краснодарский край, Новосибирская область",
+   "operators": [
+    "all"
+   ],
+   "type": "whitelist",
+   "title": "Не работает мобильный интернет 28 ноября: больше всего жалоб из Москвы и Нижнего Новгорода",
+   "source": "News.ru",
+   "url": "https://news.ru/society/pochemu-ne-rabotaet-mobilnyj-internet-28-noyabrya-prichiny-sboi-v-rossii"
+  },
+  {
+   "date": "2026-11-28",
+   "region": "Москва и Подмосковье, Свердловская область, Липецкая область, Санкт-Петербург",
+   "operators": [
+    "all"
+   ],
+   "type": "service",
+   "title": "Не работает Steam 28 ноября: массовый сбой в «Чёрную пятницу», больше 3400 жалоб",
+   "source": "МР7",
+   "url": "https://mr-7.ru/articles/2026/11/28/v-rabote-steam-proizoshel-sboi-po-vsei-rossii-news"
+  },
+  {
+   "date": "2026-11-28",
+   "region": "Россия",
+   "operators": [
+    "all"
+   ],
+   "type": "service",
+   "title": "Telegram попросил владельцев iPhone срочно обновить iOS: волна взломов аккаунтов",
+   "source": "SecurityLab",
+   "url": "http://www.securitylab.ru/news/584830.php"
+  },
+  {
+   "date": "2026-11-28",
+   "region": "Пензенская область",
+   "operators": [
+    "all"
+   ],
+   "type": "outage",
+   "title": "В Пензенской области ночью 28 ноября ограничили мобильный интернет при беспилотной опасности",
+   "source": "PToday",
+   "url": "https://www.ptoday.ru/17000-ataka-bpla-na-penzenskuju-oblast-28-nojabrja-2026-goda-dannyh-o-sbityh-net-ajeroport-penzy-vozobnovil-rabotu.html"
+  },
+  {
+   "date": "2026-11-27",
+   "region": "Архангельская область",
+   "operators": [
+    "beeline",
+    "megafon",
+    "t2"
+   ],
+   "type": "whitelist",
+   "title": "Не работает мобильный интернет в Архангельске 27 ноября: открывался только ВКонтакте",
+   "source": "29.ру",
+   "url": "https://29.ru/text/gorod/2026/11/27/76793869/"
+  },
+  {
+   "date": "2026-11-27",
+   "region": "Нижегородская область",
+   "operators": [
+    "all"
+   ],
+   "type": "outage",
+   "title": "Не работает домашний интернет в Нижнем Новгороде 27 ноября: больше 2 тысяч жалоб",
+   "source": "Нижегородская правда",
+   "url": "https://pravda-nn.ru/news/massovyj-sboj-v-rabote-interneta-proizoshel-v-nizhegorodskoj-oblasti/"
+  },
+  {
+   "date": "2026-11-27",
+   "region": "Москва и Подмосковье, Санкт-Петербург, Ленинградская область, Новосибирская область, Красноярский край, Иркутская область, Тюменская область, Псковская область, Самарская область, Свердловская область, Удмуртия, Хакасия",
+   "operators": [
+    "all"
+   ],
+   "type": "whitelist",
+   "title": "Не работает мобильный интернет 27 ноября: сбои в Москве, Петербурге, Новосибирске и ещё 10 регионах",
+   "source": "Info24",
+   "url": "https://info24.ru/news/pochemu-ne-rabotaet-mobilnyj-internet-segodnya-27-noyabrya-gde-sboi-chto-delat.html"
+  },
+  {
+   "date": "2026-11-27",
+   "region": "Санкт-Петербург, Москва, Новгородская область",
+   "operators": [
+    "all"
+   ],
+   "type": "service",
+   "title": "Не работает Telegram 27 ноября: зависает обновление, перестали работать прокси",
+   "source": "Info24",
+   "url": "https://info24.ru/news/pochemu-telegram-ne-rabotaet-segodnya-27-noyabrya-proksi-poslednie-novosti-gde-sboj.html"
+  },
+  {
+   "date": "2026-11-27",
+   "region": "Москва и Подмосковье, Санкт-Петербург",
+   "operators": [
+    "all"
+   ],
+   "type": "service",
+   "title": "Telegram 27 ноября у части пользователей заработал без VPN",
+   "source": "Пруфы",
+   "url": "https://prufy.ru/news/rossiya_i_mir/195648-telegram_nachal_rabotat_bez_vpn/"
+  },
+  {
+   "date": "2026-11-27",
+   "region": "Санкт-Петербург, Ленинградская область",
+   "operators": [
+    "all"
+   ],
+   "type": "outage",
+   "title": "Не работает мобильный интернет в Петербурге ночью 27 ноября: пик жалоб около 3:00",
+   "source": "Фонтанка",
+   "url": "https://www.fontanka.ru/2026/11/27/76793196/"
+  },
+  {
+   "date": "2026-11-27",
+   "region": "Санкт-Петербург, Ленинградская область",
+   "operators": [
+    "mts"
+   ],
+   "type": "outage",
+   "title": "Сбой мобильной сети МТС в Петербурге и Ленобласти ночью 27 ноября",
+   "source": "Фонтанка",
+   "url": "https://www.fontanka.ru/2026/11/27/76793129/"
+  },
+  {
+   "date": "2026-11-26",
+   "region": "Москва и Подмосковье, Санкт-Петербург, Татарстан, Хабаровский край, Алтайский край, Нижегородская область, Новосибирская область, Самарская область, Иркутская область, Свердловская область, Саратовская область, Ростовская область, Вологодская область, Тюменская область",
+   "operators": [
+    "all"
+   ],
+   "type": "whitelist",
+   "title": "Не работает мобильный интернет 26 ноября: сбои в десятках регионов, больше всего жалоб из Москвы и Петербурга",
+   "source": "NEWS.ru",
+   "url": "https://news.ru/society/pochemu-ne-rabotaet-mobilnyj-internet-26-noyabrya-prichiny-sboi-v-rossii"
+  },
+  {
+   "date": "2026-11-26",
+   "region": "Новосибирская область",
+   "operators": [
+    "all"
+   ],
+   "type": "slow",
+   "title": "Не работает интернет в Новосибирске: около 1,5 тысячи жалоб за сутки",
+   "source": "Сиб.фм",
+   "url": "https://sib.fm/news/2026/11/26/pochemu-v-novosibirskoj-oblasti-ne-rabotaet-internet-26-noyabrya"
+  },
+  {
+   "date": "2026-11-26",
+   "region": "Ульяновская область, Тульская область, Алтайский край",
+   "operators": [
+    "mts"
+   ],
+   "type": "slow",
+   "title": "Не работает мобильный интернет МТС: жалобы из Ульяновской и Тульской областей и Алтайского края",
+   "source": "Метарейтинг",
+   "url": "https://cybersport.metaratings.ru/articles/chto-proiskhodit-s-mts-v-rossii-segodnya/"
+  },
+  {
+   "date": "2026-11-25",
+   "region": "Татарстан",
+   "operators": [
+    "all"
+   ],
+   "type": "outage",
+   "title": "В Казани пропал мобильный интернет в Азино: работали только MAX и Яндекс",
+   "source": "АиФ Казань",
+   "url": "https://kazan.aif.ru/society/25-noyabrya-zhiteli-kazani-zhaluyutsya-na-problemy-s-mobilnym-internetom"
+  },
+  {
+   "date": "2026-11-25",
+   "region": "Самарская область",
+   "operators": [
+    "all"
+   ],
+   "type": "outage",
+   "title": "В Самарской области ночью ограничили мобильный интернет при беспилотной опасности",
+   "source": "Info24",
+   "url": "https://info24.ru/news/pochemu-ne-rabotaet-mobilnyj-internet-segodnya-25-noyabrya-gde-sboi-chto-delat.html"
+  },
+  {
+   "date": "2026-11-25",
+   "region": "Москва и Подмосковье, Санкт-Петербург и Ленинградская область, Новосибирская, Свердловская, Самарская, Тюменская, Калининградская области, Краснодарский край",
+   "operators": [
+    "beeline"
+   ],
+   "type": "slow",
+   "title": "Не работает интернет 25 ноября: больше 9 тысяч жалоб по Москве и области",
+   "source": "Men Today (по данным Downdetector)",
+   "url": "https://mentoday.ru/technics/news/25-11-2026/upali-steam-deepseek-i-saity-provaiderov-chto-proishodit-s-internetom-v-rossii-25-noyabrya"
+  },
+  {
+   "date": "2026-11-25",
+   "region": "Новосибирская область",
+   "operators": [
+    "all"
+   ],
+   "type": "slow",
+   "title": "Не работает интернет в Новосибирской области: около 1,3 тысячи жалоб за сутки",
+   "source": "Сиб.фм",
+   "url": "https://sib.fm/news/2026/11/25/pochemu-v-novosibirskoj-oblasti-ne-rabotaet-internet-25-noyabrya"
+  },
+  {
+   "date": "2026-11-24",
+   "region": "Пензенская область",
+   "operators": [
+    "all"
+   ],
+   "type": "outage",
+   "title": "В Пензе вечером ограничили мобильный интернет при беспилотной опасности",
+   "source": "Столица58",
+   "url": "https://stolica58.ru/news/obcshestvo/v-penze-obyavili-opasnost-bpla-i-ogranichili-mobilnyj-internet"
+  },
+  {
+   "date": "2026-11-24",
+   "region": "Москва и Подмосковье, Санкт-Петербург, Ленинградская, Свердловская, Новосибирская, Самарская области, Краснодарский и Красноярский края",
+   "operators": [
+    "all"
+   ],
+   "type": "slow",
+   "title": "Не работает мобильный интернет 24 ноября: почти 10 тысяч жалоб по Москве и области",
+   "source": "Men Today",
+   "url": "https://www.mentoday.ru/technics/news/24-11-2026/internet-tormozit-svyaz-propadaet-chto-proishodit-s-setyu-v-rossii-24-noyabrya/"
+  },
+  {
+   "date": "2026-11-23",
+   "region": "Москва, Санкт-Петербург",
+   "operators": [
+    "all"
+   ],
+   "type": "slow",
+   "title": "Утром перестал работать мобильный и домашний интернет, у части не открывались даже сайты из белого списка",
+   "source": "Meduza",
+   "url": "https://meduza.io/news/2026/11/23/zhiteli-moskvy-i-peterburga-pozhalovalis-chto-u-nih-perestal-rabotat-internet-kak-mobilnyy-tak-i-domashniy"
+  },
+  {
+   "date": "2026-11-23",
+   "region": "Москва и Подмосковье, Санкт-Петербург, Новосибирская, Самарская, Свердловская области, Краснодарский край",
+   "operators": [
+    "beeline"
+   ],
+   "type": "slow",
+   "title": "Больше всего жалоб на интернет пришлось на Билайн и Ростелеком",
+   "source": "Men Today (по данным Downdetector)",
+   "url": "https://www.mentoday.ru/technics/news/23-11-2026/massovye-sboi-interneta-23-noyabrya-gde-v-rossii-propala-svyaz-i-ne-rabotayut-servisy/"
+  },
+  {
+   "date": "2026-11-23",
+   "region": "Новосибирская область",
+   "operators": [
+    "all"
+   ],
+   "type": "slow",
+   "title": "Около 800 жалоб за сутки: не открывались сайты и приложения",
+   "source": "Sib.fm",
+   "url": "https://sib.fm/news/2026/11/23/pochemu-v-novosibirskoj-oblasti-ne-rabotaet-internet-23-noyabrya"
+  },
+  {
+   "date": "2026-11-23",
+   "region": "Челябинская область",
+   "operators": [
+    "all"
+   ],
+   "type": "outage",
+   "title": "Власти предупредили о перебоях связи и мобильного интернета из-за беспилотной опасности",
+   "source": "АиФ Челябинск",
+   "url": "https://chel.aif.ru/society/yuzhnouralcev-preduprezhdayut-o-pereboyah-so-svyazyu-i-internetom-23-noyabrya"
+  },
+  {
+   "date": "2026-11-22",
+   "region": "Пермский край, Челябинская и Свердловская области, ХМАО, Курганская область",
+   "operators": [
+    "t2"
+   ],
+   "type": "slow",
+   "title": "Т2: жалобы на пропавший 4G, мобильную связь и интернет",
+   "source": "Info24",
+   "url": "https://info24.ru/news/chto-s-t2-segodnya-22-noyabrya-ne-rabotaet-internet-net-svyazi-chto-delat.html"
+  },
+  {
+   "date": "2026-11-22",
+   "region": "Москва, Санкт-Петербург, Новосибирская, Свердловская, Челябинская, Нижегородская, Оренбургская, Ростовская области, Татарстан, Краснодарский край",
+   "operators": [
+    "all"
+   ],
+   "type": "outage",
+   "title": "Сбои мобильного интернета в десятках регионов на фоне беспилотной опасности",
+   "source": "News.ru",
+   "url": "https://news.ru/society/pochemu-ne-rabotaet-mobilnyj-internet-22-noyabrya-prichiny-sboi-v-rossii"
+  },
+  {
+   "date": "2026-11-22",
+   "region": "Архангельская, Липецкая, Смоленская, Вологодская, Ульяновская области, Татарстан",
+   "operators": [
+    "megafon",
+    "beeline",
+    "t2"
+   ],
+   "type": "slow",
+   "title": "Жалобы на мобильный интернет у МегаФона, Билайна и Т2 в шести регионах",
+   "source": "Метарейтинг",
+   "url": "https://cybersport.metaratings.ru/articles/chto-s-mobilnym-internetom-v-rossii/"
+  },
+  {
+   "date": "2026-11-21",
+   "region": "Вся Россия",
+   "operators": [
+    "all"
+   ],
+   "type": "service",
+   "title": "Перебои YouTube вечером: не открывался сайт, сбоило приложение и воспроизведение",
+   "source": "Метарейтинг",
+   "url": "https://cybersport.metaratings.ru/articles/chto-proishodit-s-youtube-segodnya/"
+  },
+  {
+   "date": "2026-11-21",
+   "region": "Пермский край, Санкт-Петербург",
+   "operators": [
+    "mts"
+   ],
+   "type": "slow",
+   "title": "МТС: около 300 жалоб за сутки на пропавший мобильный интернет, SMS и звонки",
+   "source": "Hi-Tech Mail",
+   "url": "https://hi-tech.mail.ru/news/145491-chto-segodnya-s-mts/"
+  },
+  {
+   "date": "2026-11-21",
+   "region": "Кировская, Владимирская, Самарская области",
+   "operators": [
+    "beeline"
+   ],
+   "type": "slow",
+   "title": "Билайн: почти 500 жалоб за сутки на мобильный интернет, звонки и SMS",
+   "source": "Hi-Tech Mail",
+   "url": "https://hi-tech.mail.ru/news/145605-chto-segodnya-s-bilajn/"
+  },
+  {
+   "date": "2026-11-21",
+   "region": "Санкт-Петербург, Ленинградская область",
+   "operators": [
+    "all"
+   ],
+   "type": "outage",
+   "title": "Мобильный интернет отключали из-за угрозы беспилотников, жалобы шли также из Москвы и десятков регионов",
+   "source": "News.ru",
+   "url": "https://news.ru/society/pochemu-ne-rabotaet-mobilnyj-internet-21-noyabrya-prichiny-sboi-v-rossii"
+  },
+  {
+   "date": "2026-11-21",
+   "region": "Санкт-Петербург",
+   "operators": [
+    "all"
+   ],
+   "type": "whitelist",
+   "title": "Утром в Петербурге открывались только сайты и приложения из белого списка",
+   "source": "Форпост Северо-Запад",
+   "url": "https://forpost-sz.ru/a/2026-11-21/peterburzhcy-pozhalovalis-na-sboj-mobilnogo-interneta-utrom-21-noyabrya"
+  },
+  {
+   "date": "2026-11-21",
+   "region": "Удмуртия, Иркутская, Псковская, Тюменская и Новосибирская области, Красноярский край, Хакасия",
+   "operators": [
+    "all"
+   ],
+   "type": "outage",
+   "title": "Отключения и ограничения скорости мобильного интернета из-за угрозы БПЛА",
+   "source": "Метарейтинг",
+   "url": "https://cybersport.metaratings.ru/articles/gde-segodnya-19-iyunya-2025-goda-otklyuchili-mobilnyi-internet-v-rossii-aktualnaya-informaciya/"
+  },
+  {
+   "date": "2026-11-20",
+   "region": "Санкт-Петербург, Ленинградская область",
+   "operators": [
+    "all"
+   ],
+   "type": "slow",
+   "title": "Утром после ночного сбоя жалобы снова выросли: около 4,9 тысячи за сутки, у части пропадал и Wi-Fi",
+   "source": "Форпост Северо-Запад (по данным Downdetector)",
+   "url": "https://forpost-sz.ru/a/2026-11-20/peterburzhcy-vnov-pozhalovalis-na-sboi-mobilnogo-interneta"
+  },
+  {
+   "date": "2026-11-20",
+   "region": "Россия (больше всего жалоб: Иваново, Новосибирск, Челябинск)",
+   "operators": [
+    "all"
+   ],
+   "type": "service",
+   "title": "Сбой Telegram: с 7:15 не отправлялись сообщения, не грузились медиа и звонки",
+   "source": "Метарейтинг",
+   "url": "https://cybersport.metaratings.ru/articles/chto-proishodit-s-telegram-segodnya/"
+  },
+  {
+   "date": "2026-11-20",
+   "region": "Санкт-Петербург",
+   "operators": [
+    "all"
+   ],
+   "type": "whitelist",
+   "title": "Ночной сбой мобильного интернета: сайты не открывались, у части жителей работали только белые списки",
+   "source": "Телеканал «Санкт-Петербург»",
+   "url": "https://tvspb.ru/news/2026/11/20/v-noch-na-20-noyabrya-v-peterburge-proizoshel-sboj-mobilnogo-interneta"
+  },
+  {
+   "date": "2026-11-19",
+   "region": "Архангельск, Липецк",
+   "operators": [
+    "megafon"
+   ],
+   "type": "slow",
+   "title": "Жалобы на общий сбой мобильного интернета МегаФона",
+   "source": "Метарейтинг",
+   "url": "https://cybersport.metaratings.ru/articles/chto-s-mobilnym-internetom-v-rossii/"
+  },
+  {
+   "date": "2026-11-19",
+   "region": "Смоленская и Вологодская области",
+   "operators": [
+    "beeline"
+   ],
+   "type": "slow",
+   "title": "Жалобы на плохую работу мобильного интернета Билайна",
+   "source": "Метарейтинг",
+   "url": "https://cybersport.metaratings.ru/articles/chto-s-mobilnym-internetom-v-rossii/"
+  },
+  {
+   "date": "2026-11-19",
+   "region": "Татарстан, Ульяновская область",
+   "operators": [
+    "t2"
+   ],
+   "type": "slow",
+   "title": "Т2: жалобы на неработающий мобильный интернет, проблемы с личным кабинетом и приложением",
+   "source": "Метарейтинг",
+   "url": "https://cybersport.metaratings.ru/articles/chto-s-mobilnym-internetom-v-rossii/"
+  },
+  {
+   "date": "2026-11-16",
+   "region": "Пермь",
+   "operators": [
+    "all"
+   ],
+   "type": "whitelist",
+   "title": "Пропадал мобильный интернет, работали только белые списки",
+   "source": "Techora",
+   "url": "https://techora.ru/news/v-permi-propal-mobilnyy-internet-soobshchayut-2026-11-16"
+  },
+  {
+   "date": "2026-11-16",
+   "region": "Новосибирская область",
+   "operators": [
+    "all"
+   ],
+   "type": "slow",
+   "title": "Перебои с загрузкой страниц, недоступны отдельные ресурсы",
+   "source": "Techora",
+   "url": "https://techora.ru/news/v-permi-propal-mobilnyy-internet-soobshchayut-2026-11-16"
+  },
+  {
+   "date": "2026-11-12",
+   "region": "Вся Россия",
+   "operators": [
+    "all"
+   ],
+   "type": "policy",
+   "title": "Белый список мобильного интернета расширен примерно до 900 ресурсов (данные Минцифры)",
+   "source": "Techora со ссылкой на Минцифры",
+   "url": "https://techora.ru/news/putin-svyazal-sboi-mobilnogo-interneta-v-2026-11-16"
+  },
+  {
+   "date": "2026-10-31",
+   "region": "Более 30 регионов, включая Москву, Петербург, Новосибирск, Екатеринбург, Казань",
+   "operators": [
+    "all"
+   ],
+   "type": "whitelist",
+   "title": "Сбои мобильного интернета, при ограничениях работал только белый список",
+   "source": "News.ru",
+   "url": "https://news.ru/society/pochemu-ne-rabotaet-mobilnyj-internet-segodnya-31-oktyabrya-prichiny-sboi-v-rossii"
+  },
+  {
+   "date": "2026-10-31",
+   "region": "Вся Россия",
+   "operators": [
+    "all"
+   ],
+   "type": "service",
+   "title": "Перебои YouTube: сотни жалоб за сутки",
+   "source": "CyberMeta",
+   "url": "https://cybersport.metaratings.ru/articles/chto-proishodit-s-youtube-segodnya/"
+  },
+  {
+   "date": "2026-10-30",
+   "region": "Москва, Петербург, Новосибирск, Казань и другие регионы",
+   "operators": [
+    "all"
+   ],
+   "type": "whitelist",
+   "title": "Массовые сбои мобильного интернета, при тревоге работали только сервисы из белого списка",
+   "source": "News.ru",
+   "url": "https://news.ru/society/pochemu-ne-rabotaet-mobilnyj-internet-segodnya-30-oktyabrya-prichiny-sboi-v-rossii"
+  },
+  {
+   "date": "2026-10-30",
+   "region": "Самарская область",
+   "operators": [
+    "all"
+   ],
+   "type": "slow",
+   "title": "Замедление мобильного интернета с 5 утра",
+   "source": "КП Самара",
+   "url": "https://www.samara.kp.ru/online/news/7248347/"
+  },
+  {
+   "date": "2026-10-30",
+   "region": "Калининградская область",
+   "operators": [
+    "all"
+   ],
+   "type": "outage",
+   "title": "Отключение электричества и перебои мобильного интернета",
+   "source": "my.ua",
+   "url": "https://my.ua/news/cluster/2026-10-31-bez-sveta-i-mobilnogo-interneta-v-rossii-tselaia-oblast-pogruzilas-v-blekaut"
+  },
+  {
+   "date": "2026-10-29",
+   "region": "Москва, центр (внутри ТТК)",
+   "operators": [
+    "all"
+   ],
+   "type": "slow",
+   "title": "Мобильный интернет замедлялся примерно в 17 раз (27-29 октября)",
+   "source": "SecurityLab",
+   "url": "https://www.securitylab.ru/news/579315.php"
+  },
+  {
+   "date": "2026-10-29",
+   "region": "Ряд регионов",
+   "operators": [
+    "all"
+   ],
+   "type": "outage",
+   "title": "Сбои связи и мобильного интернета",
+   "source": "Hi-Tech Mail",
+   "url": "https://hi-tech.mail.ru/news/145610-sboi-interneta-v-rossii/"
+  }
+ ]
+}
