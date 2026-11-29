@@ -1,0 +1,6 @@
+# GitHub Pages: служебные папки (_src, .github) и README на сайт не публикуются.
+# Jekyll по умолчанию не отдаёт файлы и папки, начинающиеся с «_» и «.».
+exclude:
+  - README.md
+  - _src
+safe: true
