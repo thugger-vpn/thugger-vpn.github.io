@@ -1,0 +1,43 @@
+name: Cleanup old logs
+
+# Удаляет старые запуски GitHub Actions вместе с логами (публичный репозиторий: логи видит любой).
+# Оставляет запуски за последние сутки, чтобы было видно, что автоматика работает.
+on:
+  schedule:
+    - cron: "41 * * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [".github/workflows/cleanup-logs.yml"]
+
+permissions:
+  actions: write
+  contents: read
+
+concurrency:
+  group: cleanup-logs
+  cancel-in-progress: false
+
+jobs:
+  cleanup:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Delete runs older than 24 hours
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          SELF: ${{ github.run_id }}
+        run: |
+          CUTOFF=$(date -u -d '24 hours ago' +%Y-%m-%dT%H:%M:%SZ)
+          : > ids.txt
+          for page in $(seq 1 9); do
+            gh api "repos/$REPO/actions/runs?per_page=100&page=$page&created=%3C$CUTOFF" \
+              --jq '.workflow_runs[] | select(.status=="completed") | .id' >> ids.txt || break
+            [ "$(wc -l < ids.txt)" -ge 850 ] && break
+          done
+          sort -u ids.txt | grep -v "^$SELF$" | head -850 > del.txt || true
+          N=0
+          while read -r id; do
+            gh api -X DELETE "repos/$REPO/actions/runs/$id" >/dev/null 2>&1 && N=$((N+1))
+          done < del.txt
+          echo "Удалено запусков: $N"
