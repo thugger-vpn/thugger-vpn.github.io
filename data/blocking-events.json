@@ -4,6 +4,17 @@
  "events": [
   {
    "date": "2026-11-30",
+   "region": "Россия",
+   "operators": [
+    "all"
+   ],
+   "type": "service",
+   "title": "WhatsApp перестал работать на iPhone с iOS ниже 15.5 с 30 ноября",
+   "source": "Tengri Life со ссылкой на WABetaInfo",
+   "url": "https://tengrinews.kz/healthy/vladeltsyi-nekotoryih-iphone-mogut-ostatsya-bez-whatsapp-614165/"
+  },
+  {
+   "date": "2026-11-30",
    "region": "Санкт-Петербург",
    "operators": [
     "all"
