@@ -407,8 +407,22 @@ function pull(){if(!CU||!T.some(function(m){return m.f==='me'}))return;
 fab.addEventListener('click',function(){fab.classList.remove('has-new');if(T.length&&CU)openChat();});
 if(CU&&T.length){pull();setInterval(function(){pull()},box.classList.contains('open')?8000:45000);}
 setInterval(function(){if(box.classList.contains('open')&&!chat.hidden)pull();},8000);
+window.__qaOpen=function(){open(true);if(CU)openChat();};
 })();
-</script>
+</script><div class="tgfb" id="tgfb" hidden><span id="tgfb-t"></span><button type="button" class="btn" id="tgfb-go"></button><button type="button" class="tgfb-x" id="tgfb-x" aria-label="×">×</button></div>
+<style>.tgfb{position:fixed;left:12px;right:12px;bottom:76px;z-index:60;display:flex;gap:10px;align-items:center;flex-wrap:wrap;padding:12px 14px;border-radius:14px;background:var(--card,#1b1d24);color:var(--fg,#fff);box-shadow:0 8px 30px rgba(0,0,0,.35);border:1px solid rgba(127,127,127,.3);max-width:560px;margin:0 auto}.tgfb[hidden]{display:none}.tgfb span{flex:1 1 220px;font-size:15px;line-height:1.35}.tgfb .btn{white-space:nowrap}.tgfb-x{background:none;border:0;color:inherit;font-size:22px;cursor:pointer;padding:0 4px}</style>
+<script>(function(){var K='tvpn_tgclick',S='tvpn_tgfb',en=document.documentElement.lang==='en';
+function g(k){try{return sessionStorage.getItem(k)}catch(e){return null}}function s(k,v){try{sessionStorage.setItem(k,v)}catch(e){}}
+function c(p){try{goatcounter.count({path:p,title:p,event:true})}catch(e){}}
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href*="t.me/ThuggerVPN_bot"]');if(a)s(K,String(Date.now()))},true);
+var b=document.getElementById('tgfb');
+document.getElementById('tgfb-t').textContent=en?"Telegram didn't open? Message us right here, we'll help you connect.":'Telegram не открылся? Напишите нам прямо здесь, поможем подключиться.';
+var go=document.getElementById('tgfb-go');go.textContent=en?'Write here':'Написать здесь';
+go.addEventListener('click',function(){b.hidden=true;c('tg-fallback/chat');if(window.__qaOpen)window.__qaOpen()});
+document.getElementById('tgfb-x').addEventListener('click',function(){b.hidden=true});
+function chk(){if(document.hidden||g(S))return;var t=+g(K);if(!t)return;var d=Date.now()-t;
+if(d>2500&&d<120000){s(S,'1');b.hidden=false;c('tg-fallback/show')}}
+document.addEventListener('visibilitychange',chk);addEventListener('focus',chk);addEventListener('pageshow',chk)})()</script>
 <script>(function(){var D=document.querySelectorAll('header details');function c(x){D.forEach(function(d){if(d!==x)d.open=false})}D.forEach(function(d){d.addEventListener('toggle',function(){if(d.open){c(d);var h=document.querySelector('header');if(h)document.documentElement.style.setProperty('--nvt',Math.round(h.getBoundingClientRect().bottom)+'px')}document.documentElement.classList.toggle('nv-open',!!document.querySelector('.nv-m[open]'))})});document.addEventListener('click',function(e){if(!e.target.closest('header details'))c(null)});document.addEventListener('keydown',function(e){if(e.key==='Escape')c(null)});document.querySelectorAll('header details a').forEach(function(a){a.addEventListener('click',function(){c(null)})})})();</script>
 </body>
 </html>
