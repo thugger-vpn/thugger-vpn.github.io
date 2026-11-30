@@ -9,9 +9,20 @@
     "all"
    ],
    "type": "outage",
-   "title": "Не работает мобильный интернет в Петербурге ночью 30 ноября: резкий рост жалоб после полуночи",
-   "source": "Фонтанка",
-   "url": "https://www.fontanka.ru/2026/11/30/76799202/"
+   "title": "Не работает мобильный интернет в Петербурге 30 ноября: ночью и снова утром, сбоит и домашний",
+   "source": "Forpost Северо-Запад",
+   "url": "https://forpost-sz.ru/a/2026-11-30/peterburzhcy-30-noyabrya-vnov-zhaluyutsya-na-problemy-s-mobilnym-internetom"
+  },
+  {
+   "date": "2026-11-30",
+   "region": "Москва и Подмосковье, Санкт-Петербург, Ленинградская область",
+   "operators": [
+    "all"
+   ],
+   "type": "vpn_block",
+   "title": "AdGuard VPN не работает 30 ноября: снова лидер жалоб в Москве и Петербурге",
+   "source": "Men Today",
+   "url": "https://www.mentoday.ru/technics/news/30-11-2026/nedelya-nachalas-bez-interneta-gde-v-rossii-propala-svyaz-i-kakie-servisy-nedostupny-30-noyabrya/"
   },
   {
    "date": "2026-11-29",
