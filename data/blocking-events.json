@@ -1,7 +1,29 @@
 {
  "source": "https://thuggervpn.github.io/index-blokirovok/",
- "updated": "2026-11-30",
+ "updated": "2026-12-01",
  "events": [
+  {
+   "date": "2026-12-01",
+   "region": "Санкт-Петербург, Ленинградская область",
+   "operators": [
+    "all"
+   ],
+   "type": "whitelist",
+   "title": "Не работает мобильный интернет в Петербурге и Ленобласти ночью 1 декабря: белые списки во время атаки БПЛА",
+   "source": "Фонтанка",
+   "url": "https://www.fontanka.ru/2026/12/01/76802154/"
+  },
+  {
+   "date": "2026-12-01",
+   "region": "Волгоградская область",
+   "operators": [
+    "all"
+   ],
+   "type": "outage",
+   "title": "Не работает мобильный интернет в Волгограде утром 1 декабря: север города и центр",
+   "source": "АиФ-Волгоград",
+   "url": "https://vlg.aif.ru/incidents/details/volgogradcy-soobshchili-o-sboe-mobilnogo-interneta-v-severnyh-rayonah"
+  },
   {
    "date": "2026-11-30",
    "region": "Россия",
