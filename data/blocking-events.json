@@ -4,6 +4,17 @@
  "events": [
   {
    "date": "2026-12-02",
+   "region": "Санкт-Петербург, Ленинградская область, Ямало-Ненецкий автономный округ",
+   "operators": [
+    "all"
+   ],
+   "type": "outage",
+   "title": "Не работает домашний интернет Дом.ру 2 декабря: сбой в Петербурге и Ленобласти",
+   "source": "RB.ru",
+   "url": "https://rb.ru/news/v-rabote-provajdera-domru-proizoshyol-masshtabnyj-sboj-ne-rabotaet-televidenie-i-internet/"
+  },
+  {
+   "date": "2026-12-02",
    "region": "Пензенская область",
    "operators": [
     "all"
