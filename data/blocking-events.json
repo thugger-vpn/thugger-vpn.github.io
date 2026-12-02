@@ -1,7 +1,51 @@
 {
  "source": "https://thuggervpn.github.io/index-blokirovok/",
- "updated": "2026-12-01",
+ "updated": "2026-12-02",
  "events": [
+  {
+   "date": "2026-12-02",
+   "region": "Пензенская область",
+   "operators": [
+    "all"
+   ],
+   "type": "whitelist",
+   "title": "Не работает мобильный интернет в Пензе ночью 2 декабря: ограничение с часу ночи до 6:36",
+   "source": "Пенза-Взгляд",
+   "url": "https://penzavzglyad.ru/news/213071/penzenskaya-oblast-nochyu-2-dekabrya-okolo-6-chasov-byla-pod-ugrozoy-udarov-bpla"
+  },
+  {
+   "date": "2026-12-02",
+   "region": "Кабардино-Балкария",
+   "operators": [
+    "all"
+   ],
+   "type": "slow",
+   "title": "Медленный мобильный интернет в Нальчике и Кабардино-Балкарии утром 2 декабря",
+   "source": "АиФ",
+   "url": "https://aif.ru/society/safety/kokov-v-kabardino-balkarii-obyavlena-aviacionnaya-opasnost"
+  },
+  {
+   "date": "2026-12-02",
+   "region": "Новосибирская область",
+   "operators": [
+    "all"
+   ],
+   "type": "outage",
+   "title": "Не работает мобильный интернет в Новосибирске: около 500 жалоб за сутки к утру 2 декабря",
+   "source": "Techora",
+   "url": "https://techora.ru/news/massovyy-sboy-mobilnogo-interneta-v-rossii-2026-12-02"
+  },
+  {
+   "date": "2026-12-02",
+   "region": "Санкт-Петербург, Ленинградская область",
+   "operators": [
+    "all"
+   ],
+   "type": "outage",
+   "title": "В Петербурге и Ленобласти мобильный интернет вернулся в ночь на 2 декабря",
+   "source": "78.ru",
+   "url": "https://78.ru/news/2026-12-01/v-peterburge-i-lenoblasti-vosstanovilas-rabota-mobilnogo-interneta"
+  },
   {
    "date": "2026-12-01",
    "region": "Санкт-Петербург, Ленинградская область",
@@ -9,7 +53,7 @@
     "all"
    ],
    "type": "whitelist",
-   "title": "Не работает мобильный интернет в Петербурге и Ленобласти ночью 1 декабря: белые списки во время беспилотной опасности",
+   "title": "Не работает мобильный интернет в Петербурге и Ленобласти ночью 1 декабря: белые списки",
    "source": "Фонтанка",
    "url": "https://www.fontanka.ru/2026/12/01/76802154/"
   },
