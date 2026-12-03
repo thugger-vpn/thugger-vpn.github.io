@@ -1,7 +1,18 @@
 {
  "source": "https://thuggervpn.github.io/index-blokirovok/",
- "updated": "2026-12-02",
+ "updated": "2026-12-03",
  "events": [
+  {
+   "date": "2026-12-03",
+   "region": "Новосибирская область",
+   "operators": [
+    "all"
+   ],
+   "type": "outage",
+   "title": "Не работает мобильный интернет в Новосибирске 3 декабря: сбои второй день, 685 жалоб за сутки",
+   "source": "Сиб.фм",
+   "url": "https://sib.fm/news/2026/12/03/pochemu-v-novosibirskoj-oblasti-ne-rabotaet-internet-3-dekabrya"
+  },
   {
    "date": "2026-12-02",
    "region": "Санкт-Петербург, Ленинградская область, Ямало-Ненецкий автономный округ",
@@ -56,6 +67,17 @@
    "title": "В Петербурге и Ленобласти мобильный интернет вернулся в ночь на 2 декабря",
    "source": "78.ru",
    "url": "https://78.ru/news/2026-12-01/v-peterburge-i-lenoblasti-vosstanovilas-rabota-mobilnogo-interneta"
+  },
+  {
+   "date": "2026-12-01",
+   "region": "Тюменская область",
+   "operators": [
+    "all"
+   ],
+   "type": "policy",
+   "title": "В Тюмени ограничения мобильного интернета сохранятся: губернатор не назвал сроков",
+   "source": "Фактология",
+   "url": "https://faktologia.com/tyumen/tyumenskij-gubernator-moor-ne-nazval-konkretnye-sroki-snyatiya-ogranichenij-s-mobilnogo-interneta"
   },
   {
    "date": "2026-12-01",
