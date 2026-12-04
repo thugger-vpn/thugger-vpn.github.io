@@ -4,6 +4,17 @@
  "events": [
   {
    "date": "2026-12-04",
+   "region": "Москва и Подмосковье",
+   "operators": [
+    "all"
+   ],
+   "type": "slow",
+   "title": "Не работает мобильный интернет в Москве 4 декабря: почти 7 тысяч жалоб за сутки",
+   "source": "Men Today",
+   "url": "https://www.mentoday.ru/technics/news/04-12-2026/sboi-interneta-v-moskve-pitere-i-samare-4-dekabrya-chto-proishodit-so-svyazyu-v-regionah/"
+  },
+  {
+   "date": "2026-12-04",
    "region": "Самарская область",
    "operators": [
     "all"
