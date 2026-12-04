@@ -4,6 +4,17 @@
  "events": [
   {
    "date": "2026-12-04",
+   "region": "Самарская область",
+   "operators": [
+    "all"
+   ],
+   "type": "outage",
+   "title": "Отключение мобильного интернета в Самаре ночью 4 декабря: с 01:30 до 05:35",
+   "source": "Самара онлайн 24",
+   "url": "https://samaraonline24.ru/samara/view/v-samarskoj-oblasti-nocu-otklucali-internet-iz-za-ugrozy-bpla"
+  },
+  {
+   "date": "2026-12-04",
    "region": "Новосибирская область",
    "operators": [
     "all"
