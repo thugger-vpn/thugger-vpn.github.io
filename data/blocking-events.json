@@ -1,7 +1,40 @@
 {
  "source": "https://thuggervpn.github.io/index-blokirovok/",
- "updated": "2026-12-03",
+ "updated": "2026-12-04",
  "events": [
+  {
+   "date": "2026-12-04",
+   "region": "Новосибирская область",
+   "operators": [
+    "all"
+   ],
+   "type": "outage",
+   "title": "Не работает мобильный интернет в Новосибирске 4 декабря: третий день сбоев, 844 жалобы за сутки",
+   "source": "Сиб.фм",
+   "url": "https://sib.fm/news/2026/12/04/pochemu-v-novosibirskoj-oblasti-ne-rabotaet-internet-4-dekabrya"
+  },
+  {
+   "date": "2026-12-03",
+   "region": "Санкт-Петербург",
+   "operators": [
+    "all"
+   ],
+   "type": "whitelist",
+   "title": "Не работает мобильный интернет в Петербурге вечером 3 декабря: жалобы на белые списки",
+   "source": "Бумага",
+   "url": "https://paperpaper.io/papernews/2026/12/3/peterburzhcy-pozhalovalis-na-problem/"
+  },
+  {
+   "date": "2026-12-03",
+   "region": "Москва и Подмосковье",
+   "operators": [
+    "all"
+   ],
+   "type": "slow",
+   "title": "Сбой мобильного интернета 3 декабря: в Москве и области больше 5 тысяч жалоб за сутки",
+   "source": "Men Today",
+   "url": "https://www.mentoday.ru/technics/news/03-12-2026/skorost-upala-do-nulya-masshtabnyi-sboi-interneta-paralizoval-desyatki-regionov-rossii/"
+  },
   {
    "date": "2026-12-03",
    "region": "Новосибирская область",
