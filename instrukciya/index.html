@@ -1,0 +1,316 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8"><meta name="robots" content="noindex,nofollow">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,follow">
+<link rel="canonical" href="https://thuggervpn.github.io/podklyuchenie/">
+<link rel="alternate" hreflang="ru" href="https://thuggervpn.github.io/instrukciya/">
+<link rel="alternate" hreflang="en" href="https://thuggervpn.github.io/en/instrukciya/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<title>Инструкция ThuggerVPN</title>
+<meta name="description" content="Как подключить ThuggerVPN на своём устройстве: iPhone, Android, Windows, Mac, Apple TV, Android TV. Только ваши шаги.">
+<style>
+/* VOICE everyday, спокойная помощь
+   IDEA карточка-инструкция из коробки: выбрал устройство, видишь только его шаги
+   PICTURE сетка устройств, затем крупные пронумерованные шаги
+   COLOUR фирменный фиолетовый ThuggerVPN на светлом и тёмном фоне
+   TYPE Manrope (как на сайте)
+   LAYOUT одна колонка до 720px, на телефоне то же самое */
+@font-face{font-family:Manrope;src:url(/assets/fonts/manrope-cyrillic-wght-normal.woff2) format("woff2");font-weight:200 800;font-display:swap;unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+@font-face{font-family:Manrope;src:url(/assets/fonts/manrope-latin-wght-normal.woff2) format("woff2");font-weight:200 800;font-display:swap}
+:root{color-scheme:light dark;--bg:light-dark(#f5f5fa,#0a0b10);--card:light-dark(#fff,#12131b);--card2:light-dark(#f0f0f6,#191b27);--ink:light-dark(#15161d,#edeff5);--muted:light-dark(#5c6375,#9aa2b3);--line:light-dark(#e4e4ee,#1f2230);--line2:light-dark(#d4d5e3,#2b2f44);--accent:light-dark(#7c3aed,#8b5cf6);--accent2:light-dark(#6d28d9,#c4b5fd);--vbg:light-dark(#f2edff,#161130);--vline:light-dark(#dacdff,#3b2f6b);--stepn:light-dark(#e6dfff,#2d2650);--warn:light-dark(#fff6e0,#2a2210);--warnl:light-dark(#f1d79a,#5a4718)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.5 Manrope,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overflow-x:clip}
+a{color:var(--accent2)}
+.wrap{max-width:720px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.top{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-block:14px}
+.logo{display:flex;align-items:center;gap:8px;font-weight:800;font-size:17px;color:var(--ink);text-decoration:none}
+.logo i{width:26px;height:26px;border-radius:8px;background:var(--accent);display:grid;place-items:center;color:#fff;font-style:normal;font-size:14px}
+.right{display:flex;gap:8px;align-items:center}
+.lang{font-size:15px;font-weight:800;text-decoration:none;color:var(--muted);border:1px solid var(--line2);padding:7px 11px;border-radius:999px}
+.help{font-size:15px;font-weight:700;text-decoration:none;color:var(--accent2);border:1px solid var(--vline);background:var(--vbg);padding:7px 12px;border-radius:999px}
+h1{font-size:clamp(30px,8vw,40px);line-height:1.08;letter-spacing:-.02em;margin:10px 0 8px}
+.sub{color:var(--muted);margin:0 0 18px;font-size:17px}
+.devs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-bottom:22px}
+.dev{appearance:none;border:1.5px solid var(--line2);background:var(--card);color:var(--ink);border-radius:14px;padding:12px 6px 10px;font:inherit;font-size:15px;font-weight:700;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:6px;line-height:1.2;text-align:center;min-height:84px}
+.dev svg{width:28px;height:28px;stroke:currentColor;fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.dev[aria-pressed=true]{border-color:var(--accent);background:var(--vbg);color:var(--accent2)}
+.dev:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:clamp(18px,4vw,26px)}
+.panel h2{font-size:26px;line-height:1.15;letter-spacing:-.01em;margin:0 0 4px}
+.app{display:flex;gap:14px;align-items:center;flex-wrap:wrap;background:var(--vbg);border:1px solid var(--vline);border-radius:16px;padding:14px;margin:14px 0 6px}
+.app b{display:block;font-size:20px}
+.app small{display:block;color:var(--muted);font-size:15px}
+.app .txt{flex:1 1 200px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;background:var(--accent);color:#fff;text-decoration:none;font-weight:800;border-radius:12px;padding:12px 18px;min-height:46px;white-space:nowrap}
+.btn.ghost{background:transparent;color:var(--accent2);border:1.5px solid var(--vline)}
+.alt{font-size:16px;color:var(--muted);margin:8px 2px 0}
+ol.steps{list-style:none;counter-reset:s;padding:0;margin:22px 0 0}
+ol.steps>li{counter-increment:s;position:relative;padding:0 0 22px 48px}
+ol.steps>li::before{content:counter(s);position:absolute;left:0;top:-2px;width:34px;height:34px;border-radius:50%;background:var(--stepn);color:var(--accent2);font-weight:800;display:grid;place-items:center}
+ol.steps>li:not(:last-child)::after{content:"";position:absolute;left:16.5px;top:38px;bottom:4px;width:1.5px;background:var(--line2)}
+ol.steps h3{font-size:19px;margin:2px 0 4px;line-height:1.3}
+ol.steps p{margin:0 0 6px}
+ol.steps ul{margin:4px 0 6px;padding-left:18px}
+ol.steps ul li{margin:2px 0}
+.k{font-weight:800;color:var(--accent2)}
+.shot{margin:10px 0 4px}
+.shot summary{cursor:pointer;color:var(--accent2);font-weight:700;font-size:16px}
+.shot img{display:block;width:min(100%,280px);height:auto;border-radius:14px;border:1px solid var(--line);margin-top:8px}
+.warn{background:var(--warn);border:1px solid var(--warnl);border-radius:14px;padding:12px 14px;margin:14px 0 0;font-size:17px}
+.ok{background:var(--vbg);border:1px solid var(--vline);border-radius:14px;padding:12px 14px;font-size:17px}
+details.faq{border-top:1px solid var(--line)}
+details.faq:last-of-type{border-bottom:1px solid var(--line)}
+details.faq summary{cursor:pointer;list-style:none;padding:14px 28px 14px 0;font-weight:700;position:relative}
+details.faq summary::-webkit-details-marker{display:none}
+details.faq summary::after{content:"+";position:absolute;right:4px;top:10px;font-size:22px;color:var(--accent2);font-weight:600}
+details.faq[open] summary::after{content:"−"}
+details.faq .a{padding:0 0 14px}
+details.faq .a p{margin:0 0 8px}
+.more{margin-top:6px;font-size:17px}
+h2.sec{font-size:22px;margin:34px 0 8px;letter-spacing:-.01em}
+.links{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:14px 0 8px}
+.links a{display:block;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px;text-decoration:none;color:var(--ink);font-weight:700;font-size:17px;line-height:1.25}
+.links a small{display:block;color:var(--muted);font-weight:500;font-size:15px;margin-top:3px}
+.foot{color:var(--muted);font-size:15px;padding-block:20px 36px}
+@media(max-width:520px){.links{grid-template-columns:minmax(0,1fr)}.app .btn{width:100%}}
+</style>
+<script>
+{
+const PAGE="ru",OTHER="/en/instrukciya/";
+const q=new URLSearchParams(location.search).get("l");
+let pref=null;
+try{if(q==="ru"||q==="en")localStorage.setItem("tvpn_lang",q);pref=localStorage.getItem("tvpn_lang")}catch(e){}
+if(!pref&&!q){const l=((navigator.languages&&navigator.languages[0])||navigator.language||"ru").toLowerCase();pref=/^(ru|uk|be|kk|ky|uz|tg|hy|az|ka|ro-md)/.test(l)?"ru":"en"}
+if(pref&&pref!==PAGE&&q!==PAGE)location.replace(OTHER+location.hash);
+document.addEventListener("DOMContentLoaded",()=>{const a=document.getElementById("lang");a.addEventListener("click",()=>{a.href=OTHER+"?l="+(PAGE==="ru"?"en":"ru")+location.hash})});
+}
+</script>
+</head>
+<body>
+<div class="wrap">
+<header class="top">
+  <a class="logo" href="/"><i>T</i>ThuggerVPN</a>
+  <div class="right"><a class="lang" id="lang" href="/en/instrukciya/?l=en" hreflang="en" lang="en">EN</a><a class="help" href="https://t.me/ThuggerVPN?direct">Помощь</a></div>
+</header>
+
+<h1>Подключите VPN за 2 минуты</h1>
+<p class="sub">Выберите устройство: покажем только его шаги.</p>
+
+<nav class="devs" aria-label="Устройство">
+  <button class="dev" data-d="iphone" aria-pressed="false"><svg viewBox="0 0 24 24"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M10.5 18.5h3"/></svg>iPhone и iPad</button>
+  <button class="dev" data-d="android" aria-pressed="false"><svg viewBox="0 0 24 24"><rect x="6" y="2" width="12" height="20" rx="2"/><path d="M6 5.5h12M6 18h12"/></svg>Android</button>
+  <button class="dev" data-d="windows" aria-pressed="false"><svg viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="13" rx="2"/><path d="M8 21h8M12 17v4"/></svg>Windows</button>
+  <button class="dev" data-d="mac" aria-pressed="false"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="11" rx="2"/><path d="M2 19h20l-1.5-4h-17z"/></svg>Mac</button>
+  <button class="dev" data-d="appletv" aria-pressed="false"><svg viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="13" rx="2"/><path d="M9 21h6"/><path d="M8.5 13l1.8-5 1.7 5M14 8l1.7 5L17.5 8"/></svg>Apple TV</button>
+  <button class="dev" data-d="androidtv" aria-pressed="false"><svg viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="13" rx="2"/><path d="M9 21h6"/><path d="M10 8.5v5l4.5-2.5z"/></svg>Android TV</button>
+</nav>
+
+<!-- ================= iPhone / iPad ================= -->
+<section class="panel" id="iphone" hidden>
+  <h2>iPhone и iPad</h2>
+    <div class="app">
+    <div class="txt"><b>OneXray</b><small>Бесплатно, есть в российском App Store</small></div>
+    <a class="btn" href="https://apps.apple.com/app/id6745748773">Скачать</a>
+  </div>
+  <p class="alt">Уже стоит Incy или Happ? Не удаляйте: вставьте в него ссылку из бота кнопкой «Из буфера».</p>
+  <ol class="steps">
+    <li><h3>Установите OneXray и откройте</h3>
+      <p><span class="k">Принять и продолжить</span> → <span class="k">На главный экран</span> → <span class="k">Разрешить</span> VPN.</p></li>
+    <li><h3>Скопируйте ссылку подписки</h3>
+      <p>В <a href="https://t.me/ThuggerVPN_bot">@ThuggerVPN_bot</a> нажмите <span class="k">🌍 Мой VPN</span> → нажмите на ссылку, она скопируется.</p></li>
+    <li><h3>Вставьте ссылку</h3>
+      <p><span class="k">Добавить серверы</span> → <span class="k">Вставить ссылку</span> → <span class="k">Импорт ссылок</span>.</p>
+      <details class="shot"><summary>Показать экран</summary><img src="/assets/blog/onexray/06.webp" alt="OneXray: пункт Вставить ссылку" width="600" height="800" loading="lazy"></details></li>
+    <li><h3>Заполните подписку</h3>
+      <ul>
+        <li>Название: <b>ThuggerVPN</b></li>
+        <li>Панель: <b>Remnawave</b></li>
+        <li>Режим: <b>Конфигурация провайдера</b></li>
+        <li><b>Расширенные</b> → включите <b>HWID</b></li>
+      </ul>
+      <p>Затем <span class="k">Добавить подписку</span>.</p>
+      <details class="shot"><summary>Показать экраны</summary><img src="/assets/blog/onexray/08.webp" alt="OneXray: название ThuggerVPN, панель Remnawave, Конфигурация провайдера" width="600" height="1051" loading="lazy"><img src="/assets/blog/onexray/09.webp" alt="OneXray: ползунок HWID включён" width="600" height="633" loading="lazy"></details></li>
+    <li><h3>Подключитесь</h3>
+      <p>Нажмите <span class="k">Подключение</span>. Сервер выбирается сам.</p>
+      <details class="shot"><summary>Показать экран</summary><img src="/assets/blog/onexray/11.webp" alt="OneXray: Подключено, Автовыбор" width="600" height="981" loading="lazy"></details></li>
+  </ol>
+  <div class="ok">✓ Готово. Проверить, что всё работает: <a href="/check/">проверка за 5 секунд</a>.</div>
+  <h2 class="sec" style="margin-top:24px">Если не получилось</h2>
+  <details class="faq"><summary>Пишет про HWID или подписка не добавляется</summary><div class="a"><p>Удалите подписку и добавьте заново, включив HWID до «Добавить подписку».</p></div></details>
+  <details class="faq"><summary>Подключено, но сайты не открываются</summary><div class="a"><p>Выберите другую страну: «Конфигурации провайдера» → страна.</p></div></details>
+  <details class="faq"><summary>Пишет про лимит устройств</summary><div class="a"><p>В боте: <span class="k">Управление</span> → «Сбросить сессии устройств», затем добавьте подписку заново.</p></div></details>
+  <p class="more">Все экраны по шагам: <a href="/blog/onexray-kak-nastroit/">настройка OneXray с картинками</a></p>
+</section>
+
+<!-- ================= Android ================= -->
+<section class="panel" id="android" hidden>
+  <h2>Android</h2>
+  <div class="app">
+    <div class="txt"><b>Incy</b><small>Бесплатно · Google Play</small></div>
+    <a class="btn" href="https://play.google.com/store/apps/details?id=llc.itdev.incy">Скачать</a>
+  </div>
+  <p class="alt">Google Play не открывается? <a href="https://github.com/INCY-DEV/incy-platforms/releases/download/latest/Incy.apk">Скачайте Incy.apk</a></p>
+  <ol class="steps">
+    <li><h3>Скопируйте ссылку подписки</h3>
+      <p>В <a href="https://t.me/ThuggerVPN_bot">@ThuggerVPN_bot</a> нажмите <span class="k">🌍 Мой VPN</span> → нажмите на ссылку, она скопируется.</p></li>
+    <li><h3>Добавьте её в Incy</h3>
+      <p>В Incy нажмите <span class="k">Из буфера</span>.</p></li>
+    <li><h3>Подключитесь</h3>
+      <p><span class="k">Подключиться</span> → <span class="k">OK</span>.</p></li>
+    <li><h3>Чтобы VPN не отключался</h3>
+      <p>Настройки → Приложения → Incy → Батарея → <b>Без ограничений</b>.</p></li>
+  </ol>
+  <div class="ok">✓ Готово. Проверить, что всё работает: <a href="/check/">проверка за 5 секунд</a>.</div>
+  <h2 class="sec" style="margin-top:24px">Если не получилось</h2>
+  <details class="faq"><summary>VPN отключается, когда гаснет экран</summary><div class="a"><p>Сделайте шаг 4. На Xiaomi ещё включите «Автозапуск».</p></div></details>
+  <details class="faq"><summary>На Wi-Fi работает, на мобильном нет</summary><div class="a"><p>Скорее всего, белые списки. <a href="/check/">Проверить за 5 секунд</a></p></div></details>
+  <details class="faq"><summary>Подключено, но ничего не грузится</summary><div class="a"><p>Выберите другую страну. Не помогло: в боте <span class="k">🔄 Обновить подписку</span>.</p></div></details>
+  <p class="more">Подробно: <a href="/blog/incy-vpn-kak-nastroit/">настройка Incy</a> · <a href="/blog/vpn-na-android-otklyuchaetsya/">VPN на Android отключается</a></p>
+</section>
+
+<!-- ================= Windows ================= -->
+<section class="panel" id="windows" hidden>
+  <h2>Windows</h2>
+  <div class="app">
+    <div class="txt"><b>Incy для Windows</b><small>Бесплатно · официальный установщик</small></div>
+    <a class="btn" href="https://github.com/INCY-DEV/incy-platforms/releases/download/latest/incy-windows-setup.exe">Скачать</a>
+  </div>
+  <ol class="steps">
+    <li><h3>Установите Incy</h3>
+      <p>Синее окно Windows: <span class="k">Подробнее</span> → <span class="k">Выполнить в любом случае</span>.</p></li>
+    <li><h3>Скопируйте ссылку подписки</h3>
+      <p>В Telegram на компьютере: <a href="https://t.me/ThuggerVPN_bot">@ThuggerVPN_bot</a> → <span class="k">🌍 Мой VPN</span> → нажмите на ссылку.</p></li>
+    <li><h3>Добавьте её в Incy</h3>
+      <p>В Incy нажмите <span class="k">Из буфера</span>.</p></li>
+    <li><h3>Подключитесь</h3>
+      <p><span class="k">Подключиться</span>. Если Windows спросит права администратора: <span class="k">Да</span>.</p></li>
+  </ol>
+  <div class="ok">✓ Готово. Проверить, что всё работает: <a href="/check/">проверка за 5 секунд</a>.</div>
+  <h2 class="sec" style="margin-top:24px">Если не получилось</h2>
+  <details class="faq"><summary>Работает только браузер, а игры и Telegram нет</summary><div class="a"><p>Приложение в режиме «Системный прокси». В настройках выберите режим <b>VPN (TUN)</b>: тогда через VPN пойдёт весь компьютер.</p></div></details>
+  <details class="faq"><summary>Антивирус ругается на установщик</summary><div class="a"><p>Это нормально для VPN-приложений. Скачивайте только по кнопке выше.</p></div></details>
+  <details class="faq"><summary>Подключено, но сайты не открываются</summary><div class="a"><p>Выберите другую страну. Не помогло: в боте <span class="k">🔄 Обновить подписку</span>.</p></div></details>
+  <p class="more">Подробно: <a href="/blog/vpn-na-kompyuter/">VPN на компьютер</a></p>
+</section>
+
+<!-- ================= Mac ================= -->
+<section class="panel" id="mac" hidden>
+  <h2>Mac</h2>
+    <div class="app">
+    <div class="txt"><b>OneXray для Mac</b><small>Бесплатно, есть в российском App Store, macOS 13+</small></div>
+    <a class="btn" href="https://apps.apple.com/app/id6745748773">Скачать</a>
+  </div>
+  <ol class="steps">
+    <li><h3>Скопируйте ссылку подписки</h3>
+      <p><a href="https://t.me/ThuggerVPN_bot">@ThuggerVPN_bot</a> → <span class="k">🌍 Мой VPN</span> → нажмите на ссылку.</p></li>
+    <li><h3>Вставьте ссылку в OneXray</h3>
+      <p><span class="k">Добавить серверы</span> → <span class="k">Вставить ссылку</span> → <span class="k">Импорт ссылок</span>.</p></li>
+    <li><h3>Заполните подписку</h3>
+      <ul>
+        <li>Название: <b>ThuggerVPN</b></li>
+        <li>Панель: <b>Remnawave</b></li>
+        <li>Режим: <b>Конфигурация провайдера</b></li>
+        <li><b>Расширенные</b> → включите <b>HWID</b></li>
+      </ul>
+      <p>Затем <span class="k">Добавить подписку</span>.</p></li>
+    <li><h3>Подключитесь</h3>
+      <p><span class="k">Подключение</span> → <span class="k">Разрешить</span> и пароль от Mac.</p></li>
+  </ol>
+  <div class="ok">✓ Готово. Mac считается отдельным устройством.</div>
+  <p class="more">Экраны те же, что на iPhone: <a href="/blog/onexray-kak-nastroit/">настройка OneXray с картинками</a></p>
+</section>
+
+<!-- ================= Apple TV ================= -->
+<section class="panel" id="appletv" hidden>
+  <h2>Apple TV</h2>
+    <div class="app">
+    <div class="txt"><b>Happ - Proxy Utility for TV</b><small>Бесплатно, есть в российском App Store, tvOS 17.6+</small></div>
+    <a class="btn" href="https://apps.apple.com/app/id6748297274">Открыть в App Store</a>
+  </div>
+  <p class="alt">На приставке: App Store → поиск «Happ».</p>
+  <ol class="steps">
+    <li><h3>Скопируйте ссылку на телефоне</h3>
+      <p><a href="https://t.me/ThuggerVPN_bot">@ThuggerVPN_bot</a> → <span class="k">🌍 Мой VPN</span> → нажмите на ссылку.</p></li>
+    <li><h3>Передайте ссылку на телевизор</h3>
+      <p><b>С iPhone:</b> выберите в Happ поле для ссылки, на iPhone появится клавиатура → <span class="k">Вставить</span>.</p>
+      <p><b>С любого телефона:</b> <span class="k">Web Import</span> → наведите камеру на QR-код → вставьте ссылку → <span class="k">Send</span>.</p></li>
+    <li><h3>Подключитесь</h3>
+      <p>Нажмите подключение → <span class="k">Разрешить</span>.</p></li>
+  </ol>
+  <h2 class="sec" style="margin-top:8px">Если не получилось</h2>
+  <details class="faq"><summary>Клавиатура на iPhone не появляется</summary><div class="a"><p>iPhone и Apple TV должны быть в одной сети Wi-Fi.</p></div></details>
+  <details class="faq"><summary>Серверы пропали после перезагрузки</summary><div class="a"><p>Добавьте подписку заново: ссылка та же.</p></div></details>
+  <details class="faq"><summary>Happ не устанавливается</summary><div class="a"><p>Обновите tvOS: Настройки → Система → Обновление ПО.</p></div></details>
+  <p class="more">Подробно: <a href="/blog/vpn-na-apple-tv/">VPN на Apple TV по шагам</a></p>
+</section>
+
+<!-- ================= Android TV ================= -->
+<section class="panel" id="androidtv" hidden>
+  <h2>Android TV и Google TV</h2>
+    <div class="app">
+    <div class="txt"><b>Happ</b><small>Бесплатно, Google Play на телевизоре</small></div>
+    <a class="btn" href="https://play.google.com/store/apps/details?id=com.happproxy">Google Play</a>
+  </div>
+  
+  <ol class="steps">
+    <li><h3>Скопируйте ссылку на телефоне</h3>
+      <p><a href="https://t.me/ThuggerVPN_bot">@ThuggerVPN_bot</a> → <span class="k">🌍 Мой VPN</span> → нажмите на ссылку.</p></li>
+    <li><h3>Передайте ссылку на телевизор</h3>
+      <p>В Happ: <span class="k">Web Import</span> → наведите камеру телефона на QR-код → вставьте ссылку → <span class="k">Send</span>.</p></li>
+    <li><h3>Подключитесь</h3>
+      <p>Нажмите подключение → <span class="k">OK</span>.</p></li>
+  </ol>
+    <p class="more">Нет нужного шага или другой телевизор (Samsung, LG)? <a href="https://t.me/ThuggerVPN?direct">Напишите нам</a>, подскажем.</p>
+</section>
+
+<!-- ================= Общее ================= -->
+<h2 class="sec">Управление подпиской</h2>
+<p style="margin:0 0 8px">Всё в боте, кнопка <span class="k">Управление</span>.</p>
+<details class="faq"><summary>Сменил телефон или пишет «лимит устройств»</summary><div class="a"><p><span class="k">Управление</span> → «Сбросить сессии устройств».</p></div></details>
+<details class="faq"><summary>Когда-то делился ссылкой, и лимит всё время занят</summary><div class="a"><p><span class="k">Управление</span> → «Сбросить ссылку», затем вставьте новую ссылку на свои устройства.</p></div></details>
+<details class="faq"><summary>Приложение пишет ошибку или пропали страны</summary><div class="a"><p><span class="k">🌍 Мой VPN</span> → <span class="k">🔄 Обновить подписку</span>.</p></div></details>
+<details class="faq"><summary>Работает только на Wi-Fi, а на мобильном нет</summary><div class="a"><p>Скорее всего, белые списки оператора. <a href="/check/">Проверить за 5 секунд</a>. Для таких часов в боте есть режим для белых списков.</p></div></details>
+<details class="faq"><summary>Когда заканчивается подписка</summary><div class="a"><p>В боте <span class="k">🌍 Мой VPN</span>, строка «📆 Оплачен до».</p></div></details>
+
+<div class="links">
+  <a href="https://t.me/ThuggerVPN?direct">Помощь<small>Ответит живой человек</small></a>
+  <a href="https://t.me/ThuggerVPN">Канал<small>Где сбои и что работает</small></a>
+  <a href="/blog/">Статьи<small>Если не работает YouTube, Telegram и др.</small></a>
+</div>
+<p class="foot">© 2026 ThuggerVPN · <a href="/podklyuchenie/">Полная версия инструкции</a></p>
+</div>
+
+<script>
+{
+const ids=["iphone","android","windows","mac","appletv","androidtv"];
+const btns=[...document.querySelectorAll(".dev")];
+function guess(){
+  const u=navigator.userAgent||"";
+  if(/iPhone|iPad|iPod/.test(u)||(/Macintosh/.test(u)&&navigator.maxTouchPoints>1))return "iphone";
+  if(/Android/.test(u))return /TV|AFT|BRAVIA|SMART-TV/i.test(u)?"androidtv":"android";
+  if(/Windows/.test(u))return "windows";
+  if(/Macintosh|Mac OS X/.test(u))return "mac";
+  return "iphone";
+}
+function show(d,scroll){
+  if(!ids.includes(d))d=guess();
+  ids.forEach(i=>{document.getElementById(i).hidden=i!==d});
+  btns.forEach(b=>b.setAttribute("aria-pressed",b.dataset.d===d?"true":"false"));
+  if(scroll)document.getElementById(d).scrollIntoView({behavior:"smooth",block:"start"});
+}
+btns.forEach(b=>b.addEventListener("click",()=>{
+  try{history.replaceState(null,"","#"+b.dataset.d)}catch(e){}
+  show(b.dataset.d,true);
+}));
+window.addEventListener("hashchange",()=>show(location.hash.slice(1),false));
+show(location.hash.slice(1),false);
+}
+</script>
+<script data-goatcounter="https://thuggervpn.goatcounter.com/count" async src="/assets/gc/count.js"></script>
+</body>
+</html>
